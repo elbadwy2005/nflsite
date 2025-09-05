@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fixed-Width Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 1024px;
+        height: 1625px;
+        background: white;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+    } #textbox {
+        width: 768px;
+        height: 768px;
+        margin: 48px auto;
+        border: 1px dashed gray;
+    } #banner {
+        width: 1024px;
+    } h1 {
+        font: 40pt/1.4em 'Bungee';
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: rgba(1,51,105,9);
+    } p {
+        font: 14pt/1.4em Georgia;
+        width: 768px;
+        margin: 24px auto;
+        padding-bottom: 40px;
+    } img.float-left {
+        width: 300px;
+        float: left;
+        margin: 0 24px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Georgia;
+        list-style: none;
+        float: left;
+        width: 50%;
+        height: 40px;
+        text-align: center;
+        background: brown;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } a li:hover {
+        background: red;
+	} video {
+		margin: 0 auto;
+		display: block;
+		box-shadow: 2px 3px 6px dimgray;
+	}
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="footballfield.jpg" />
+        <ul>
+			<li>Home</li>
+		    <a href="video.html">
+            <li>Current Best Players</li></a>
+		
+        </ul>
+		
+        <h1>The National Football League</h1>
+        <p><img class="float-left" src="80sMontana.jpg" />
+            The National Football League (NFL) stands as the premier professional football organization in the United States, captivating millions of fans each season. Founded in 1920, it has grown from a small regional league into a massive cultural institution. The NFL currently features 32 teams divided between the American Football Conference (AFC) and the National Football Conference (NFC). Each season culminates in the Super Bowl, one of the world’s most-watched sporting events, blending athletic competition with entertainment, tradition, and spectacle.</p>
+		<p><img class="float-left" src="NEvNYG7.jpg" />
+            Beyond the games themselves, the NFL represents a major economic and social force. Teams generate billions through television rights, merchandise, and ticket sales, while players achieve worldwide recognition. The league also influences culture through charitable programs, youth initiatives, and community outreach. At the same time, it faces challenges including debates on player safety, concussions, and labor relations. Despite these issues, the NFL remains an enduring symbol of American sports, resilience, and competitive spirit.</p>
+		<video width="610" height="330" controls poster="Poster-Zach-video.jpg">
+		<source src="Zach-NFLweb-Video.mov">
+		</video>
+		
+   </div>
+</body>
+</html>

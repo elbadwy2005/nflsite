@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head>
+<meta charset="UTF-8">
+<title>Fixed-Width Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Georgia;
+        src: url(Georgia.ttf);
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 1024px;
+        height: 1325px;
+        background: white;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+    } #banner {
+        width: 1024px;
+    } h1 {
+        font: 48pt/1.4em 'Bungee';
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: rgba(1,51,105,9);
+    } p {
+        font: 14pt/1.4em Georgia;
+        width: 768px;
+        margin: 24px auto;
+    } .float-left {
+        width: 350px;
+        float: left;
+        margin: 0 24px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Georgia;
+        list-style: none;
+        float: left;
+        width: 50%;
+        height: 40px;
+        text-align: center;
+        background: brown;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } a li:hover {
+        background: red;
+    } #arrow {
+    width: 75px;
+    height: 75px;
+    display: block;
+    margin: 24px 0 0 24px; 
+    clear: both;           
+}
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="footballfield.jpg" />
+        <ul>
+            <a href="index.html">
+			<li>Home</li></a>
+            <li>Current Best Players</li>
+        </ul>
+
+        <h1>Current Best Players</h1>
+        <p><img class="float-left" src="JoshAllen.jpg" />
+            Josh Allen, quarterback for the Buffalo Bills, has quickly risen to become one of the NFL’s most dynamic and exciting players. Drafted seventh overall in 2018, Allen was initially viewed as a raw prospect, but his combination of size, arm strength, and athleticism made him a unique talent. Over the years, he has developed into a polished passer and a dangerous dual-threat quarterback, capable of making highlight-reel throws and game-changing runs. His leadership and resilience have energized Buffalo’s franchise, turning the Bills into consistent contenders while also making Allen a fan favorite across the league.</p>
+		
+		<p><img class="float-left" src="SaquonBarkley.jpeg" />
+            Saquon Barkley is one of the most dynamic running backs in the National Football League, known for his rare combination of speed, strength, and agility. Born in 1997 in the Bronx, New York, Barkley rose to prominence at Penn State University, where his explosive plays made him a national star. Drafted second overall by the New York Giants in 2018, he immediately proved his worth by winning NFL Offensive Rookie of the Year. Despite injuries affecting some seasons, Barkley’s resilience, leadership, and ability to break long runs have cemented his reputation as a game-changing talent.</p>
+	<a href="#banner">
+    <img id="arrow" src="arrow.png" />
+	</a>
+    </div>
+</body>
+</html>
